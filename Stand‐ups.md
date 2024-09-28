@@ -36,7 +36,7 @@ We interviewed 8 people and used affinity diagram to analyze results to themes. 
 | ![probeSignalised](https://github.com/user-attachments/assets/1e7e121b-5d8d-465c-be32-6629ea46f31a)| ![probeUnsignalised](https://github.com/user-attachments/assets/8f7fcc9b-e060-4ed7-92c1-244b9bc2dc92)   |
 
 ## Solution
-My solution involves placing interactive panels on the ground at each side of the street. Users can play a game on these panels using their feet. The game involves swapping fruits: a menu will display specific fruits that the user needs to collect, and they must use their feet to exchange fruits in the panel. When the traffic light changes from red to green, the game will automatically stop, regardless of what stage the user is at in the game. This approach aims to engage pedestrians and reduce phone usage while waiting to cross.
+Our solution involves placing interactive panels on the ground at each side of the street. Users can play a game on these panels using their feet. The game involves swapping fruits: a menu will display specific fruits that the user needs to collect, and they must use their feet to exchange fruits in the panel. When the traffic light changes from red to green, the game will automatically stop, regardless of what stage the user is at in the game. This approach aims to engage pedestrians and reduce phone usage while waiting to cross.
 
 ## Project Plan
 - Week 9: Implement Unity and Arduino
