@@ -1,4 +1,4 @@
-# 2st Stand-ups Presentation
+# 2nd Stand-ups Presentation
 ## Problem Space Recap
 Our research shows that over 30% of pedestrians in Australia are distracted by their phones while crossing streets, leading to accidents. More than 95% of smartphone users are aged 18 to 29, making them our target audience. Our project focuses on phone use during road crossing rather than phone addiction because the term addiction refers to specific symptoms and mental consequences. From the user research, we observed that users tend to use their phones at familiar intersections but avoid doing so in unfamiliar places. This highlights the importance of improving situational awareness rather than addressing addiction.
 
