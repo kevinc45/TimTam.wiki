@@ -10,6 +10,7 @@ The documentation of the project will be stored in five different folders:
 
 # [Prototypes](https://github.com/kevinc45/timtam/tree/main/prototypes)
 * [Paper Prototype](https://github.com/kevinc45/TimTam/tree/main/prototypes/paperPrototype)
+* [Functional Prototype](https://github.com/kevinc45/TimTam/tree/main/prototypes/Prototype)
 
 # Stan-up Presentation
 * [1st Stand Up](https://github.com/kevinc45/TimTam/wiki/1st-Stand%E2%80%90up)
