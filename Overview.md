@@ -1,6 +1,4 @@
-# Overview
-
-## From the brief
+**From the brief**
 On a dedicated WIKI page, you will synthesise and explain your design process. Consider this a top-level narrative of the design work you have carried out, curated from the day-to-day documentation of the work completed. You may use the [location framework](http://designforlocation.org/) to think through your process, and how you communicate it to an outside audience. You will also need to document your evaluations with users, methods you have selected and any analysis of evaluation data.
 
 We are looking for a document that compliments the other parts of the prototype: the prototype itself, ethical considerations, design artefacts & promotional material. It should explain how the prototype came to be and why it is the way it is. We expect this will contain both written and pictorial content and should be referenced or hyperlinked where appropriate. Please note that this is not an essay or research paper—in some cases, a sequence of photos, screenshots or wireframes of your prototype with annotations may suffice.
