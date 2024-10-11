@@ -1,23 +1,12 @@
-Welcome to the TimTam wiki!
-The documentation of the project will be stored in five different folders:
+Welcome to the TimTam wiki! Read along to find out about our project and how we build it!
 
-# [User Research](https://github.com/kevinc45/timtam/tree/main/userResearch)
-* [Observation Note](https://github.com/kevinc45/TimTam/blob/main/userResearch/observations.md)
-* [Quantitative Survey Results](https://github.com/kevinc45/TimTam/blob/main/userResearch/Survey.md)
-* [Probe Result](https://github.com/kevinc45/TimTam/blob/main/userResearch/probe.md)
-   * [Probe Images](https://github.com/kevinc45/TimTam/tree/main/userResearch/probeDocumentation)
-
-
-# [Prototypes](https://github.com/kevinc45/timtam/tree/main/prototypes)
-* [Paper Prototype](https://github.com/kevinc45/TimTam/tree/main/prototypes/paperPrototype)
-* [Functional Prototype](https://github.com/kevinc45/TimTam/tree/main/prototypes/Prototype)
-
-# Stan-up Presentation
-* [1st Stand Up](https://github.com/kevinc45/TimTam/wiki/1st-Stand%E2%80%90up)
-* [2nd Stand Up](https://github.com/kevinc45/TimTam/wiki/2nd-Stand%E2%80%90up)
-
-# Ethical Consideration
-* [Ethical Consideration](https://github.com/kevinc45/TimTam/wiki/Design-Process-Overview)
-
-# Design Process Overview
-* [Design Process](https://github.com/kevinc45/TimTam/wiki/Design-Process-Overview)
+# Table of Contents
+[1. Overview](https://github.com/kevinc45/TimTam/wiki/1.-Overview)  
+[2. Literature Research](https://github.com/kevinc45/TimTam/wiki/2.-Literature-Research)  
+[3. User Research](https://github.com/kevinc45/TimTam/wiki/3.-User-Research)  
+[4. Design Requirements](https://github.com/kevinc45/TimTam/wiki/4.-Design-Requirements)  
+[5. Design Process Methods](https://github.com/kevinc45/TimTam/wiki/5.-Design-Process-Methods)  
+[6. Prototyping Process](https://github.com/kevinc45/TimTam/wiki/6.-Prototyping-Process)  
+[7. User Evaluation](https://github.com/kevinc45/TimTam/wiki/7.-User-Evaluation)  
+[8. Checkpoints (Stand‐Ups)](https://github.com/kevinc45/TimTam/wiki/8.-Checkpoints-(Stand%E2%80%90Ups))  
+[9. Ethical Considerations](https://github.com/kevinc45/TimTam/wiki/9.-Ethical-Considerations)
