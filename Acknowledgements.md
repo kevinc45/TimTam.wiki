@@ -1,0 +1,1 @@
+The writers acknowledge the use of **[Grammarly](https://grammarly.com)** for grammar-checking purpose only.
