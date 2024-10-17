@@ -1,6 +1,6 @@
-![Chef Cross Logo](https://github.com/kevinc45/TimTam/blob/main/report/img/Logo.jpg)
-
 Welcome to the TimTam wiki! Read along to find out about our project, **Chef Cross** and how we build it!
+
+![Chef Cross Logo](https://github.com/kevinc45/TimTam/blob/main/report/img/Logo.jpg)
 
 # Table of Contents
 [1. Design Process Overview](https://github.com/kevinc45/TimTam/wiki/1.-Overview)  
