@@ -4,7 +4,7 @@ Welcome to the TimTam wiki! Read along to find out about our project, **Chef Cro
 
 
 # Table of Contents
-[1. Design Process Overview](https://github.com/kevinc45/TimTam/wiki/1.-Overview)  
+[1. Design Process Overview](https://github.com/kevinc45/TimTam/wiki/1.-Design-Process-Overview)  
 [2. Literature Research](https://github.com/kevinc45/TimTam/wiki/2.-Literature-Research)  
 [3. User Research](https://github.com/kevinc45/TimTam/wiki/3.-User-Research)  
 [4. Design Requirements](https://github.com/kevinc45/TimTam/wiki/4.-Design-Requirements)  
